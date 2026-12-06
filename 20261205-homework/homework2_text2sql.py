@@ -1,6 +1,4 @@
 # 作业二：LangGraph 开发 SQL 查询工具（Text-to-SQL，精简版）
-# 流程：权限校验 -> Schema 检索 -> SQL 生成 -> 多层校验 -> EXPLAIN+执行 -> 结果校验 -> 自然语言回答
-# 校验/结果失败回生成节点重写，最多 3 次。
 
 import re
 import sqlglot
@@ -19,7 +17,7 @@ DB_HOST = "127.0.0.1"
 DB_PORT = 3306
 DB_USER = "root"
 DB_PASSWORD = "root"
-DB_NAME = "day0817_2"        # 换库改成 day0817 即可
+DB_NAME = "day0817_2"       
 
 # 模型（百炼 qwen4-max）
 model = ChatOpenAI(
