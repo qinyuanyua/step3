@@ -22,7 +22,7 @@ DB_NAME = "day0817_2"
 # 模型（百炼 qwen4-max）
 model = ChatOpenAI(
     model="qwen4-max",
-    api_key="sk-ws-H.XHDMYMR.2RBQ.MEUCIQCaP2RxKxNhYAcYtLKuxoJgZpfMm3Oaj5_jfqU4rtCzngIgObnRN4T9VlvWuH67OtxtHHx2GBxATM0vyx0eJeeY7Jw",
+    api_key="",
     base_url="https://cn-beijing.maas.qianwenaiapi.com/compatible-mode/v1",
     temperature=0.3,          # SQL 生成用低温，输出更稳
     extra_body={"enable_thinking": False},
